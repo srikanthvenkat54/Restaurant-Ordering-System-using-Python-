@@ -1,0 +1,49 @@
+Project Overview
+This project is a simple console-based restaurant ordering system developed using Python.
+It allows users to view menu items, select food, enter quantity, and automatically calculate the total bill.
+
+Features
+Displays restaurant menu with prices
+Allows user to select items
+Accepts quantity input
+Calculates total bill automatically
+Menu-driven program
+Uses loops for continuous ordering
+Handles invalid input
+
+Problem Statement
+Manual order taking and billing in restaurants can lead to errors and consume more time. A simple automated system is required to display menu items, accept orders, and calculate the total bill efficiently.
+
+Objective
+To develop a simple restaurant ordering system using Python
+To display food items with prices
+To allow users to select items and enter quantity
+To calculate the total bill automatically
+To understand functions, loops, and conditional statements
+
+Tools Used
+Python 3
+VS Code / IDLE
+
+Description
+This project simulates a basic restaurant ordering process.
+The system displays a menu with items such as Pizza, Burger, and Pasta along with their prices.
+Users select items by entering the corresponding number and specify the quantity.
+The system calculates the cost based on user input and keeps updating the total bill until the user chooses to exit.
+It uses functions for menu display, loops for repeated ordering, and conditional statements for processing user choices.
+
+Algorithm
+Start the program
+Display the restaurant menu
+Ask the user to enter item number
+If item is selected:
+Ask for quantity
+Add cost to total bill
+If user selects exit option, stop ordering
+If input is invalid, display error message
+Repeat until user exits
+Display total bill
+End the program
+
+Conclusion
+This project demonstrates how Python can be used to build a simple restaurant ordering system using functions, loops, and conditional statements. It helps in understanding real-world applications of basic programming concepts.
